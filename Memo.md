@@ -22,7 +22,7 @@
 
 ## Useful Elixir functions
 
-Nxリファレンス（下記）のうち、AI・MLの鬼門であるreshape含む、行列操作の入門編で扱ったもの - piacerex
+> Nxリファレンス（下記）のうち、AI・MLの鬼門であるreshape含む、行列操作の入門編で扱ったもの - piacerex
 
 See https://hexdocs.pm/nx/Nx.html
 
@@ -50,6 +50,7 @@ Nx.tensor([1, 2, 3, 4], names: [:x])
 # 名前を取得できる
 Nx.tensor([[1, 2], [3, 4]], names: [:x, :y])
 |> Nx.names
+
 Nx.tensor([1, 2, 3, 4])
 |> Nx.slice([1], [2])
 
