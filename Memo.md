@@ -119,3 +119,49 @@ Nx.equal(Nx.tensor([1, -1, 3]), Nx.tensor([1, 2, 3]))
 #   [1, 0, 1]
 # >
 ```
+
+### Nx.to_batched_list/2
+
+- Converts the tensor to a list of tensors
+
+```elxiir
+Nx.tensor(Enum.map(0..9, fn _ -> [1, 2, 3] end))
+|> Nx.to_batched_list(2) 
+# [
+#   #Nx.Tensor<
+#     s64[2][3]
+#     [
+#       [1, 2, 3],
+#       [1, 2, 3]
+#     ]
+#   >,
+#   #Nx.Tensor<
+#     s64[2][3]
+#     [
+#       [1, 2, 3],
+#       [1, 2, 3]
+#     ]
+#   >,
+#   #Nx.Tensor<
+#     s64[2][3]
+#     [
+#       [1, 2, 3],
+#       [1, 2, 3]
+#     ]
+#   >,
+#   #Nx.Tensor<
+#     s64[2][3]
+#     [
+#       [1, 2, 3],
+#       [1, 2, 3]
+#     ]
+#   >,
+#   #Nx.Tensor<
+#     s64[2][3]
+#     [
+#       [1, 2, 3],
+#       [1, 2, 3]
+#     ]
+#   >
+# ]
+```
