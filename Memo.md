@@ -1,4 +1,3 @@
-
 ## [How to Create Neural Network in Elixir Using Nx and Axon](https://curiosum.com/blog/how-create-neural-network-elixir-nx-axon) by MATEUSZ TATARSKI
 
 - train a simple [Convolutional Neural Network] to classify [CIFAR-10] images.
@@ -36,14 +35,13 @@
 ## Nx functions
 
 ```elixir
-  {train_labels, test_labels} =
-    d.labels_binary
-    |> Nx.from_binary(d.labels_type)            # Create a one-dimensional tensor from a binary
-    |> Nx.new_axis(-1)                          # Adds a new axis of size 1
-    |> Nx.equal(Nx.tensor(Enum.to_list(0..9)))  # Create a one-dimentional tensor of 0..9
-    |> Nx.to_batched_list(32)                   # Converts the tensor to a list of tensors
-    |> Enum.split(1000)
-
+{train_labels, test_labels} =
+  d.labels_binary
+  |> Nx.from_binary(d.labels_type)            # Create a one-dimensional tensor from a binary
+  |> Nx.new_axis(-1)                          # Adds a new axis of size 1
+  |> Nx.equal(Nx.tensor(Enum.to_list(0..9)))  # Create a one-dimentional tensor of 0..9
+  |> Nx.to_batched_list(32)                   # Converts the tensor to a list of tensors
+  |> Enum.split(1000)
 ```
 
 ### Nx.from_binary/2
@@ -63,7 +61,7 @@ Nx.from_binary(<<6, 9, 9, 4, 1>>, {:u, 8})
 - Adds a new axis of size 1
 
 ```elixir
-# TODO: What is second arg?
+# What is second arg (-1) for???
 Nx.from_binary(<<6, 9, 9, 4, 1>>, {:u, 8}) |> Nx.new_axis(-1)
 # #Nx.Tensor<
 #   u8[5][1]
@@ -113,5 +111,11 @@ Nx.equal(Nx.tensor([1, 2, 3]), Nx.tensor([1, 2, 3]))
 # #Nx.Tensor<
 #   u8[3]
 #   [1, 1, 1]
+# >
+
+Nx.equal(Nx.tensor([1, -1, 3]), Nx.tensor([1, 2, 3]))
+# #Nx.Tensor<
+#   u8[3]
+#   [1, 0, 1]
 # >
 ```
