@@ -32,17 +32,7 @@
   - truck
 - Hex package: https://hexdocs.pm/scidata/Scidata.CIFAR10.html
 
-## Nx functions
-
-```elixir
-{train_labels, test_labels} =
-  d.labels_binary
-  |> Nx.from_binary(d.labels_type)            # Create a one-dimensional tensor from a binary
-  |> Nx.new_axis(-1)                          # Adds a new axis of size 1
-  |> Nx.equal(Nx.tensor(Enum.to_list(0..9)))  # Create a one-dimentional tensor of 0..9
-  |> Nx.to_batched_list(32)                   # Converts the tensor to a list of tensors
-  |> Enum.split(1000)
-```
+## Useful Elixir functions
 
 ### Nx.from_binary/2
 
@@ -126,7 +116,7 @@ Nx.equal(Nx.tensor([1, -1, 3]), Nx.tensor([1, 2, 3]))
 
 ```elxiir
 Nx.tensor(Enum.map(0..9, fn _ -> [1, 2, 3] end))
-|> Nx.to_batched_list(2) 
+|> Nx.to_batched_list(2)
 # [
 #   #Nx.Tensor<
 #     s64[2][3]
@@ -164,4 +154,12 @@ Nx.tensor(Enum.map(0..9, fn _ -> [1, 2, 3] end))
 #     ]
 #   >
 # ]
+```
+
+### Enum.split/2
+
+- Splits the enumerable into two enumerables, leaving count elements in the first one.
+
+```elixir
+
 ```
