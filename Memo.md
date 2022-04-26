@@ -20,7 +20,7 @@
   - truck
 - Hex package: https://hexdocs.pm/scidata/Scidata.CIFAR10.html
 
-## Useful Elixir functions
+## 行列操作の入門編で扱ったもの by piacerex
 
 > Nxリファレンス（下記）のうち、AI・MLの鬼門であるreshape含む、行列操作の入門編で扱ったもの - piacerex
 
@@ -67,6 +67,8 @@ Nx.from_binary(<<12, 34, 56, 78>>, {:s, 8})
 Nx.tensor([[1, 2, 3, 4], [3, 4, 2, 1], [2, 3, 4, 1], [3, 2, 1, 4]])
 |> Nx.to_heatmap
 ```
+
+## Nx functions memo
 
 ### Nx.tensor/2
 
