@@ -1,4 +1,5 @@
-# [How to Create Neural Network in Elixir Using Nx and Axon](https://curiosum.com/blog/how-create-neural-network-elixir-nx-axon) by MATEUSZ TATARSKI
+
+## [How to Create Neural Network in Elixir Using Nx and Axon](https://curiosum.com/blog/how-create-neural-network-elixir-nx-axon) by MATEUSZ TATARSKI
 
 - train a simple [Convolutional Neural Network] to classify [CIFAR-10] images.
   - load data
