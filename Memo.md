@@ -1,3 +1,16 @@
+## Install Hex packages
+
+```elixir
+Mix.install(
+  [
+    {:axon, "~> 0.1.0-dev", github: "elixir-nx/axon"},
+    {:exla, "~> 0.2.0", sparse: "exla", override: true},
+    {:nx, "~> 0.2.0", sparse: "nx", override: true},
+    {:scidata, "~> 0.1.5"}
+  ]
+)
+```
+
 ## Axon
 
 - allows the creation of neural networks in Elixir
@@ -69,6 +82,8 @@ Nx.tensor([[1, 2, 3, 4], [3, 4, 2, 1], [2, 3, 4, 1], [3, 2, 1, 4]])
 ```
 
 ## Nx functions memo
+
+See https://hexdocs.pm/nx/Nx.html
 
 ### Nx.tensor/2
 
