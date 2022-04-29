@@ -79,15 +79,17 @@ one_hot_encoded_labels = (
 ## Batch data
 
 - Convert one big tensor to a list of tensors
+- Split the list into first 1000 and the rest
 
 ```elixir
 batch_and_split_fn = fn tensor ->
   tensor
   |> Nx.to_batched_list(32)
+  |> tap(&IO.puts("length: #{length(&1)}"))
   |> Enum.split(1000)
 end
 
-{train_images, test_images} = batch_and_split_fn.(reshaped_images)
+{train_images, test_images} = batch_and_split_fn.(reshaped_images) ; nil
 
-{train_labels, test_labels} = batch_and_split_fn.(one_hot_encoded_labels)
+{train_labels, test_labels} = batch_and_split_fn.(one_hot_encoded_labels) ; nil
 ```
