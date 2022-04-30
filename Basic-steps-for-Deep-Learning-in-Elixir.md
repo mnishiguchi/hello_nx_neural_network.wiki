@@ -1,0 +1,12 @@
+- decide on a problem to solve 
+  - e.g., recognize a hand-written number
+- build a network
+  - e.g., Axonのサンプルから全結合 |> dropout |> 全結合
+- collect data for learning
+  - e.g., data from MNIST
+- do the learning
+  - `Axon.Loop.trainer`
+- save the leaning results and the network
+  - Erlang DETS
+- do the prediction in an app
+  - Use the leaning results and the network that are persisted in Erlang DETS
