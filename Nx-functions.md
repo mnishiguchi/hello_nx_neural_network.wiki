@@ -1,5 +1,3 @@
-
-
 ## 行列操作の入門編で扱ったもの by piacerex
 
 > Nxリファレンス（下記）のうち、AI・MLの鬼門であるreshape含む、行列操作の入門編で扱ったもの - piacerex
