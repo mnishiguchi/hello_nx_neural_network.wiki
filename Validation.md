@@ -1,0 +1,2 @@
+- validates the model with our validation data from earlier 
+- to ensure the model is not over-fitting on the training data
