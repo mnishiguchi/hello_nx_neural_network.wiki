@@ -1,0 +1,2 @@
+- one cycle through the data
+- we'll cycle through the data N times during training
